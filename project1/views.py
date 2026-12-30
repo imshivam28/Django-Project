@@ -1,7 +1,7 @@
 from django.http import HttpResponse
 from django.shortcuts import render
 from .models import BlogPost
-
+from django.shortcuts import render, get_object_or_404
 
 
 # Create your views here.
@@ -21,4 +21,13 @@ def blog_list(request):
         request,
         "project1/blog_list.html",
         {"posts": posts}
+    )
+    
+def blog_detail(request, post_id):
+     post = get_object_or_404(BlogPost, id=post_id)
+
+     return render(
+        request,
+        "project1/blog_detail.html",
+        {"post": post}
     )
