@@ -1,0 +1,14 @@
+{% extends "project1/base.html" %}
+
+{% block title %}Home – Django Quest{% endblock %}
+
+{% block content %}
+  <h1>Welcome to your Django Quest project! 🚀</h1>
+  <p>Your Django project now uses a shared base layout and real templates.</p>
+
+  <p>Next steps you can try:</p>
+  <ul>
+    <li><a href="{% url 'blog_list' %}">View your blog posts</a></li>
+    <li>Add or edit posts in the Django admin</li>
+  </ul>
+{% endblock %}

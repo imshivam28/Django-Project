@@ -9,7 +9,7 @@ from django.shortcuts import render, get_object_or_404
 
 
 def home(request):
-    return HttpResponse("Hello from your Django Quest app!")
+    return render(request, "project1/home.html")
 
 def blog_list(request):
 
