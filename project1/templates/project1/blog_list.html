@@ -1,78 +1,23 @@
+{% extends "project1/base.html" %}
 
-<!DOCTYPE html>
-<html lang="en">
+{% block title %}Blog Posts – Django Quest{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% block content %}
+  <h1>Blog Posts</h1>
 
-    <title>My Blog Posts</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
-            padding: 30px;
-        }
-
-        h1 {
-            text-align: center;
-            color: #222;
-        }
-
-        .post {
-            background: white;
-            padding: 20px;
-            margin: 20px auto;
-            max-width: 700px;
-            border-radius: 8px;
-        }
-
-        .post h2 {
-            color: #2563eb;
-        }
-
-        .date {
-            color: gray;
-        }
-    </style>
-</head>
-
-<body>
-
-    <h1>My Blog Posts</h1>
-
-    {% if posts %}
-
-        {% for post in posts %}
-
-            <div class="post">
-
-                
-    <h2>
-        <a href="{% url 'blog_detail' post.id %}">
-            {{ post.title }}
-        </a>
-    </h2>
-
-
-                <p class="date">
-                    {{ post.created_at|date:"F j, Y" }}
-                </p>
-
-                <p>
-                    {{ post.content|truncatechars:120 }}
-                </p>
-
-            </div>
-
-        {% endfor %}
-
-    {% else %}
-
-        <p>No posts found. Add posts from Django Admin.</p>
-
-    {% endif %}
-
-</body>
-</html>
+  {% if posts %}
+    <ul>
+      {% for post in posts %}
+        <li>
+          <a href="{% url 'blog_detail' post.id %}">
+            <strong>{{ post.title }}</strong>
+          </a>
+          <br />
+          <em>{{ post.created_at|date:"F j, Y" }}</em>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No posts yet. Add some from the admin panel!</p>
+  {% endif %}
+{% endblock %}
