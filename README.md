@@ -1,346 +1,170 @@
-# 🚀 The Django Quest  
-Wellcome to Django Quest. Build Your First Django Project!
+📌 About the Projec
+Django Quest is a beginner-friendly, step-by-step Django development project designed to understand the fundamentals of web development using the Django framework.
 
-![Use Template – 🚀](https://img.shields.io/badge/Use_this_Template-🚀_Do_NOT_Fork!-1db660?style=for-the-badge&logo=github)
+Throughout this project, I built a Django application from scratch and learned how to create a project, configure applications, work with databases, define models, manage migrations, use Django Admin, and display dynamic database content on webpages.
 
+The project follows a structured learning approach using Git, GitHub, branches, and Pull Requests.
 
-> ⚠️ **Important:**  
-> This repository is a **Template** for the Django Quest.  
-> **Do not** clone or fork this repo to do the exercises.  
-> Instead, click **Use this template → Create a new repository** and work in **your own copy**.
+🎯 Project Objectives
 
-[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)]()
-[![Django](https://img.shields.io/badge/Django-4.x-092E20?logo=django&logoColor=white)]()
-[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&logoColor=white)]()
-[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-orange?logo=github&logoColor=white)]()
-[![GitHub PRs](https://img.shields.io/badge/GitHub-Pull%20Requests-brightgreen?logo=github&logoColor=white)]()
+Understand Django project architecture.
 
-Welcome to the **Django Setup Quest** — an interactive, automated, step-by-step journey where you build a fully working Django project using **GitHub Issues**, **Branches**, **Pull Requests**, and **GitHub Actions CI**.
+Learn how Django applications work.
 
-Whether you're building a blog, a to-do app, an online shop, or your own idea — this Quest gives you the solid foundation for any Django project you start in the future.
+Create and manage database models.
 
----
+Understand URL routing and views.
 
-# 🧰 Tech Stack & Skills You Will Learn
+Work with Django templates.
 
-### 🐍 Backend & Python
-- Python 3  
-- Django  
-- Virtual environments (`venv`)  
-- Settings, apps, URLs, models, migrations, templates, and admin  
+Perform database migrations.
 
-### 📦 Environment & Dependencies
-- Installing packages with `pip`  
-- Managing dependencies (`requirements.txt`)  
-- Understanding environment isolation  
+Manage application data through Django Admin.
 
-### 🗃 Database Layer
-- Django ORM  
-- Models & migrations  
-- Django Admin  
+Display dynamic content from the database.
 
-### 🌐 Web Fundamentals
-- URL routing  
-- Views  
-- Templates  
-- Rendering DB data  
+Practice Git and GitHub workflows.
 
-### 🛠 Git & GitHub Workflow
-- Branching  
-- Commit hygiene  
-- Pull Requests  
-- CI checks  
-- Merging safely   
----
+📂 Project Structure
 
-# ⭐ How to Start the Quest
+Django-Project/
+│
+├── project1/
+│ ├── migrations/
+│ ├── templates/
+│ │ └── project1/
+│ │ ├── blog_list.html
+│ │ └── blog_detail.html
+│ ├── admin.py
+│ ├── apps.py
+│ ├── models.py
+│ ├── tests.py
+│ ├── urls.py
+│ └── views.py
+│
+├── Django-Project/
+│ ├── **init**.py
+│ ├── settings.py
+│ ├── urls.py
+│ ├── asgi.py
+│ └── wsgi.py
+│
+├── manage.py
+├── requirements.txt
+└── README.md
 
-## 1️⃣ Create your repo from this template  
-1. Click **Use this template**  
-2. Select **Create a new repository**  
-3. Name it anything you like  
-4. Recommended: make it **public**  
-5. Click **Create repository**
+✨ Features Implemented
 
----
+1. Django Project Setup
 
-## 2️⃣ Create **Issue 1**  
-Automation cannot begin until Issue 1 exists.
+Created and configured a Django project.
 
-1. Go to your new repo  
-2. Open **Issues**  
-3. Click **New Issue**  
-4. Choose:  
-   **Issue 1 – Setup Django & Dependencies**  
-5. Submit Issue 1  
+Installed Django and managed project dependencies.
 
-🎉 The Quest has officially begun.
+Created a virtual environment.
 
----
+2. Django Application
 
-# 🧩 The Quest Loop
+Created a Django app.
 
-<details>
-<summary><strong>🔁 Click to view</strong></summary>
-Each Issue contains step-by-step instructions, screenshots, tips, and common mistakes for that specific task.  
-You’ll find all the detailed explanations inside the Issues themselves — this section is just a quick overview of the workflow.
+Registered the app in INSTALLED_APPS.
 
-### 1️⃣ Open the current Issue  
-Read the instructions carefully — the Issue explains exactly what to do and what the CI will check.
+Configured application structure.
 
-### 2️⃣ Create your branch  
-Must start with:
+3. URL Routing and Views
 
-```
-issue-X-
-```
+Configured project-level and app-level URLs.
 
-Examples:
+Connected URLs with Django views.
 
-```
-issue-1-install-django
-issue-3-create-app
-issue-5-models
-```
+Returned HTTP responses.
 
-### 3️⃣ Do the work locally
->> Please make sure you are working in the **issue** branch.
+4. Models and Database
 
-### 4️⃣ Commit & push  
-```
-git add .
-git commit -m "Completed Issue X"
-git push -u origin issue-X-description
-```
+Created Django models to represent application data.
 
-### 5️⃣ Open a Pull Request  
-Base: `main`  
-Compare: `issue-X-*`
+Used SQLite as the database.
 
-### 6️⃣ CI validates your progress
+Created and applied migrations.
 
-### 7️⃣ Fix anything CI reports
+5. Django Admin Panel
 
-### 8️⃣ Merge the PR & close the Issue  
-Closing each Issue automatically generates the next one.
+Created a superuser.
 
-</details>
+Registered models in admin.py.
 
----
+Managed database records through the Django Admin interface.
 
-# 💻 Git & Terminal Cheat Sheet
+6. Dynamic Data Display
 
-<details>
-<summary><strong>📚 Click to expand</strong></summary>
+Retrieved database records using Django ORM.
 
-| Action | Command |
-|--------|---------|
-| Create branch | `git checkout -b issue-X-name` |
-| Check changes | `git status` |
-| Stage | `git add .` |
-| Commit | `git commit -m "message"` |
-| Push | `git push -u origin issue-X-name` |
-| Switch | `git checkout main` |
-| Update | `git pull` |
+Passed data from views to HTML templates.
 
-After merging:
+Displayed real database content on webpages.
 
-```
-git checkout main
-git pull
-```
+7. Blog List and Detail Pages
 
-</details>
+Implemented a blog listing page.
 
----
+Created dynamic blog detail pages.
 
-## 🛠 Troubleshooting Guide
+Used dynamic URL parameters to retrieve individual blog posts.
 
-<details>
-<summary><strong>❌ CI says "requirements.txt not found" (click to expand)</strong></summary>
+8. Git and GitHub Workflow
 
-You probably forgot to create or commit `requirements.txt`.
+Worked with Git branches.
 
-Fix:
+Committed and pushed code.
 
-```bash
-pip freeze --local > requirements.txt
-git add requirements.txt
-git commit -m "Add requirements file"
-git push
-```
+Practiced Pull Requests.
 
-Then reopen your PR page and wait for CI to re-run.
+Completed the final Quest through a Pull Request into the main branch.
 
-</details>
+📚 What I Learned
 
-<details>
-<summary><strong>❌ CI says "Django is missing from requirements.txt"</strong></summary>
+By completing this project, I gained practical knowledge of:
 
-You may have installed Django but didn’t regenerate `requirements.txt`.
+Django project and app structure.
 
-Fix:
+Python virtual environments.
 
-```bash
-pip install "Django>=4.2,<6.0"   # if not already installed
-pip freeze --local > requirements.txt
-git add requirements.txt
-git commit -m "Ensure Django is in requirements"
-git push
-```
+Dependency management using requirements.txt.
 
-</details>
+Django models and ORM.
 
-<details>
-<summary><strong>❌ CI says "manage.py not found"</strong></summary>
+Database migrations.
 
-This usually means the project was created without the final dot:
+Django Admin customization.
 
-```bash
-django-admin startproject <project_name> .
-```
+URL routing and views.
 
-**Fix:**
+HTML templates and dynamic rendering.
 
-1. Remove any incorrect extra nested folders (if needed)  
-2. Re-run:
+ListView and DetailView concepts.
 
-```bash
-django-admin startproject <project_name> .
-```
+Git commands, branches, and Pull Requests.
 
-3. Commit and push the new files:
+Basic backend web development workflows.
 
-```bash
-git add manage.py <project_name>/
-git commit -m "Fix project structure"
-git push
-```
+🚀 Future Improvements
 
-</details>
+Some features I would like to add in the future:
 
-<details>
-<summary><strong>❌ CI says "Could not resolve root URL '/'"</strong></summary>
+User registration and authentication.
 
-Check these:
+Login and logout functionality.
 
-1. You created `<app_name>/urls.py` with a pattern for `""` (empty path)  
-2. Your `<project_name>/urls.py` includes your app URLs:
+Create, Read, Update, and Delete (CRUD) operations.
 
-```python
-from django.urls import path, include
+Blog categories and comments.
 
-urlpatterns = [
-    path("admin/", admin.site.urls),
-    path("", include("<app_name>.urls")),
-]
-```
+Search and filtering functionality.
 
-Don’t forget to:
+Pagination.
 
-```bash
-git add <app_name>/urls.py <project_name>/urls.py
-git commit -m "Wire up root URL"
-git push
-```
+Responsive frontend using Bootstrap or Tailwind CSS.
 
-</details>
+Deployment using Render or Railway.
 
-<details>
-<summary><strong>❌ CI failing on migrations</strong></summary>
-
-Run the commands locally to see the full error:
-
-```bash
-python manage.py makemigrations
-python manage.py migrate
-```
-
-Common fixes:
-
-- Check for typos in `models.py`  
-- Make sure your app is in `INSTALLED_APPS`  
-- Make sure you imported `models` correctly  
-
-After fixing:
-
-```bash
-git add <app_name>/models.py <app_name>/migrations/
-git commit -m "Fix model and migrations"
-git push
-```
-
-</details>
-
-<details>
-<summary><strong>❌ CI shows only a notice: "No Django Quest checks ran..."</strong></summary>
-
-This means your **branch name** is wrong.  
-It must start with:
-
-```bash
-issue-X-
-```
-
-Examples that **work**:
-
-- `issue-1-setup-django`
-- `issue-3-blog-app`
-- `issue-5-models`
-
-Examples that **do not work**:
-
-- `issue1`
-- `setup-issue-1`
-- `my-branch`
-
-Create a correctly named branch and repeat the steps for that Issue.
-
-</details>
-
----
-
-# 🎉 You're Ready!
-
-You will build:
-
-- A Django project  
-- A custom app  
-- URL routing  
-- Templates  
-- Models & migrations  
-- Admin + Superuser  
-- A complete backend foundation  
-
-Good luck ⚡🧙‍♂️
-
----
-
-## 📘 Full Django Set up guide
-
-If you’d like a full end-to-end explanation of how a Django project is created — including diagrams and all commands used in the Quest — check out the **Django Setup Guide** in the Wiki.
-
-👉  [![Django Setup Guide](https://img.shields.io/badge/Wiki-Django%20Setup%20Guide-0A66C2?style=for-the-badge)](https://github.com/tindyc/django-quest/wiki/Django-Set-up-Guide)
-
----
-
-## 💬 Need Help or Want to Ask Questions?
-
-All help and Q&A happens in **GitHub Discussions** for this repo.
-
-👉 [Go to Discussions](https://github.com/tindyc/django-quest/discussions)
-
-Use:
-- **General** – Chat about anything related to this Quest.
-- **Help & Support** – if you're stuck on a Quest issue or wiki step  
-- **Django & Python Concepts** – to ask about explanations in the wiki  
-- **Quest & Wiki Feedback** – to suggest improvements  
-- **Show Your Project** – to share what you built 🎉
-
-## 📬 Contact Me on Discord
-
-<a href="https://discord.com/users/tindychan">
-  <img src="https://img.shields.io/badge/Message%20Me%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-
-> Happy to help with debugging, installation issues, or anything in the Quest.
+Thank you for visiting my Django Quest project! 🚀
